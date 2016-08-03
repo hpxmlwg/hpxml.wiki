@@ -13,6 +13,7 @@ the point of this is to document all the things that have to happen on the techn
  - Wait for vote from working group.
  - Publish release.
  - Create new schema documentation link for release tag.
+ - Update [HPXML Toolbox](https://hpxml.nrel.gov) to use new version.
 
 ## Major Version
 
@@ -26,3 +27,4 @@ the point of this is to document all the things that have to happen on the techn
  - Wait for vote from working group.
  - Publish release.
  - Create new schema documentation link for release tag.
+ - Update [HPXML Toolbox](https://hpxml.nrel.gov) to use new version.
