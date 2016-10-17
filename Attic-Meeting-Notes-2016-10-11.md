@@ -32,7 +32,7 @@ One comment (Gamaliel, I think) that got some traction was that we should make a
 
 ## Action Items
 - [ ] Noel: Come up with a straw man
-- [ ] Gamaliel: going to send some HPXML files.
+- [x] Gamaliel: going to send some HPXML files.
 - [ ] Set up meeting with Brandon to see interface.
 
 
