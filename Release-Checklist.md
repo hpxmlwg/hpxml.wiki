@@ -6,7 +6,7 @@ the point of this is to document all the things that have to happen on the techn
 
  - Add the version number to the enumeration list on the `schemaVersion` attribute.
  - Change the version number in the `version` attribute in the xsds.
- - Change version in examples.
+ - Update version in examples.
  - Change version in guide.
  - Draft release, including changelog.
  - Check everything one last time.
